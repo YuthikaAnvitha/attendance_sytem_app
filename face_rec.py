@@ -14,9 +14,9 @@ import time
 from datetime import datetime
 
 # Connect to Redis Client
-hostname='redis-14346.c261.us-east-1-4.ec2.redns.redis-cloud.com'
-port=14346
-password='75dtohB74B9ja7IPxVmkr8qsVSrH76BQ'
+hostname = 'redis-12236.c330.asia-south1-1.gce.redns.redis-cloud.com'
+port = 12236
+password = 'VmbHPxUWskFhjrD4joY9LOWdQuecA4nO'
 
 r = redis.StrictRedis(host=hostname,
                       port=port,
